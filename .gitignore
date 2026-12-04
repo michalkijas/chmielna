@@ -1,0 +1,4 @@
+# Oryginalne zdjęcia (6000x4000, ~150MB) – strona korzysta z wersji
+# zoptymalizowanych w assets/photos/, więc surowe pliki nie trafiają do repo.
+/images/
+.DS_Store

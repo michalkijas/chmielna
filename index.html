@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mieszkanie do wynajęcia – ul. Chmielna 27/31, Warszawa</title>
+  <meta name="description" content="Jednopokojowe, w pełni wyposażone mieszkanie 30 m² do wynajęcia w samym centrum Warszawy, przy ul. Chmielnej 27/31. 3 minuty do Metra Centrum i Świętokrzyska." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://unpkg.com" />
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <p class="hero__eyebrow">Wynajem mieszkania &middot; Śródmieście</p>
+      <h1>Przytulne 1-pokojowe mieszkanie w sercu Warszawy</h1>
+      <p class="hero__address">📍 ul. Chmielna 27/31, Warszawa</p>
+
+      <ul class="hero__facts">
+        <li>30 m²</li>
+        <li>1 pokój</li>
+        <li>1. piętro</li>
+        <li>Dostępne od zaraz</li>
+        <li>Najem długoterminowy</li>
+      </ul>
+
+      <p class="hero__price">Czynsz <strong>3000 zł</strong> / mies. + czynsz administracyjny + media wg liczników</p>
+
+      <nav class="hero__nav" aria-label="Nawigacja strony">
+        <a href="#galeria">Galeria</a>
+        <a href="#opis">Opis mieszkania</a>
+        <a href="#lokalizacja">Lokalizacja</a>
+        <a href="#warunki">Warunki najmu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="galeria">
+      <div class="container">
+        <h2>Galeria zdjęć</h2>
+        <p class="section__lead">Kliknij w miniaturkę, aby zobaczyć powiększenie.</p>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <section id="opis">
+      <div class="container">
+        <h2>Opis mieszkania</h2>
+        <p>
+          Oferuję na wynajem funkcjonalny i w pełni wyposażony jednopokojowy lokal mieszkalny
+          o powierzchni 30 m², zlokalizowany w kamienicy przy ulicy Chmielnej w Warszawie (Śródmieście).
+        </p>
+        <p>
+          Mieszkanie jest wyjątkowo ciche dzięki ekspozycji na wewnętrzne podwórze. Duże okno na całą
+          szerokość ściany zapewnia doskonałe doświetlenie wnętrza. Lokal dostępny od zaraz, idealny dla
+          osób poszukujących komfortowego miejsca do życia w samym sercu miasta.
+        </p>
+
+        <h3>Szczegóły nieruchomości</h3>
+        <dl class="specs">
+          <div class="specs__card">
+            <dt>Powierzchnia</dt>
+            <dd>30 m²</dd>
+          </div>
+          <div class="specs__card">
+            <dt>Piętro</dt>
+            <dd>1. piętro</dd>
+          </div>
+          <div class="specs__card">
+            <dt>Układ</dt>
+            <dd>Pokój dzienny z wydzielonymi strefami, aneks kuchenny, łazienka, przedpokój</dd>
+          </div>
+          <div class="specs__card">
+            <dt>Widok</dt>
+            <dd>Ciche, spokojne podwórze</dd>
+          </div>
+          <div class="specs__card">
+            <dt>Stan</dt>
+            <dd>Gotowe do zamieszkania od zaraz</dd>
+          </div>
+          <div class="specs__card">
+            <dt>Parking</dt>
+            <dd>Brak miejsca parkingowego (strefa płatnego parkowania)</dd>
+          </div>
+          <div class="specs__card">
+            <dt>Balkon</dt>
+            <dd>Brak</dd>
+          </div>
+        </dl>
+
+        <h3>Wyposażenie i standard wykończenia</h3>
+        <div class="equipment">
+          <div class="equipment__group">
+            <h3>Strefa wypoczynkowa i do pracy</h3>
+            <ul>
+              <li>Rozkładany narożnik z funkcją spania – dodatkowy materac nawierzchniowy (topper) zwiększający komfort spania</li>
+              <li>2 pufy schowane w podłokietniku narożnika</li>
+              <li>Stolik kawowy</li>
+              <li>Stół jadalniany z 3 krzesłami</li>
+              <li>Przestronna, pojemna szafa w zabudowie na całą ścianę</li>
+              <li>Biurko do pracy wraz z ergonomicznym krzesłem obrotowym z zagłówkiem</li>
+            </ul>
+          </div>
+          <div class="equipment__group">
+            <h3>Aneks kuchenny</h3>
+            <ul>
+              <li>Płyta indukcyjna</li>
+              <li>Piekarnik elektryczny z funkcją kuchenki mikrofalowej</li>
+              <li>Lodówka</li>
+              <li>Czajnik elektryczny</li>
+              <li>Zestaw naczyń i przyborów kuchennych</li>
+            </ul>
+          </div>
+          <div class="equipment__group">
+            <h3>Łazienka</h3>
+            <ul>
+              <li>Duża, wygodna wanna</li>
+              <li>Umywalka z szafką, lustro</li>
+              <li>WC</li>
+            </ul>
+          </div>
+          <div class="equipment__group">
+            <h3>Przedpokój i wyposażenie gospodarcze</h3>
+            <ul>
+              <li>Pralka</li>
+              <li>Odkurzacz</li>
+              <li>Deska do prasowania</li>
+              <li>Suszarka na pranie</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lokalizacja">
+      <div class="container">
+        <h2>Lokalizacja i komunikacja</h2>
+        <p class="section__lead">
+          Lokal znajduje się w jednej z najbardziej pożądanych lokalizacji w Warszawie, zapewniającej
+          bezpośredni dostęp do infrastruktury miejskiej, kulturalnej i handlowej.
+        </p>
+        <div id="map" role="img" aria-label="Mapa z lokalizacją mieszkania i ważnymi miejscami w okolicy"></div>
+        <ul class="map-legend">
+          <li><span class="dot dot--home"></span> ul. Chmielna 27/31 – mieszkanie</li>
+          <li><span class="dot dot--poi"></span> Metro Centrum (M1) – ok. 3 min pieszo</li>
+          <li><span class="dot dot--poi"></span> Metro Świętokrzyska (M1/M2) – ok. 3 min pieszo</li>
+          <li><span class="dot dot--poi"></span> Dworzec Centralny – ok. 10 min pieszo</li>
+          <li><span class="dot dot--poi"></span> Złote Tarasy – ok. 10 min pieszo</li>
+          <li><span class="dot dot--poi"></span> Pasaż Wiecha – kawiarnie, restauracje, sklepy</li>
+        </ul>
+        <p class="section__lead" style="margin-top:1.5rem;">
+          W bezpośrednim sąsiedztwie znajdują się także węzły tramwajowe i autobusowe na
+          ul. Marszałkowskiej oraz Al. Jerozolimskich, a także Pasaż Wiecha z licznymi kawiarniami,
+          restauracjami, drogeriami, sklepami spożywczymi, teatrami i kinami.
+        </p>
+      </div>
+    </section>
+
+    <section id="warunki">
+      <div class="container">
+        <h2>Opłaty i warunki najmu</h2>
+        <div class="terms">
+          <p><strong>Czynsz:</strong> 3000 zł / miesiąc + czynsz administracyjny + media (wg liczników)</p>
+          <ul>
+            <li><strong>Okres najmu:</strong> długoterminowy (umowa na minimum 1 rok)</li>
+            <li><strong>Formuła najmu:</strong> najem okazjonalny</li>
+            <li><strong>Dostępność:</strong> od zaraz</li>
+            <li>Wymagana umowa najmu okazjonalnego oraz polisa OC Najemcy (koszt ok. 50–70 zł/rok)</li>
+          </ul>
+        </div>
+        <p class="note">
+          Mieszkanie idealne dla singla lub pary, osób pracujących w centrum, ceniących wysoki standard
+          i ciszę połączoną z bliskością wielkomiejskiego życia. Bez zwierząt, dla osób niepalących.
+        </p>
+        <p class="note">Zapraszamy do kontaktu i obejrzenia mieszkania na żywo!</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Oferta prywatna &middot; ul. Chmielna 27/31, Warszawa</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Zamknij podgląd">&times;</button>
+    <button class="lightbox__prev" id="lightboxPrev" aria-label="Poprzednie zdjęcie">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption class="lightbox__counter" id="lightboxCounter"></figcaption>
+    </figure>
+    <button class="lightbox__next" id="lightboxNext" aria-label="Następne zdjęcie">&#8250;</button>
+  </div>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="js/photos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
